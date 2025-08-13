@@ -1,0 +1,14 @@
+{
+    "extends": "../tsconfig.json",
+    "compilerOptions": {
+      "target": "ES6",
+      "module": "ESNext",
+      "moduleResolution": "Node",
+      "jsx": "react-jsx",
+      "types": ["react", "react-dom"],
+      // "lib": ["dom", "es2015"],
+      "composite": true,
+      "noEmit": false,
+    },
+    "include" : ["./**/*.ts", "./**/*.tsx"]
+  }

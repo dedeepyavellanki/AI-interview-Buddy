@@ -1,0 +1,19 @@
+{
+    "compilerOptions": {
+      "outDir": "./dist",
+      "rootDir": ".",
+      "strict": true,
+      "removeComments": true,
+      "sourceMap": true,
+      "esModuleInterop": true,
+      "noImplicitAny": true,
+      // "jsx": "react",
+      // "types": ["react", "react-dom"]  
+    },
+    "exclude": ["node_modules", "dist"],
+    "references": [
+      { "path": "./client" },
+      { "path": "./server" },
+    ]
+  }
+  
